@@ -2,34 +2,34 @@
 class CharterNightly < Formula
   desc "Command-line access to Charter workspaces (nightly channel)"
   homepage "https://charter.build"
-  version "0.49.1"
+  version "0.50.1"
 
   on_macos do
     on_arm do
-      url "https://releases.charter.build/cli/nightly/0.49.1/charter-0.49.1-darwin-arm64.tar.gz"
-      sha256 "c8a69c7a022ec4a0fdef3e125f4fb725d57fd71a94f69410df588d2da7cb01b8"
+      url "https://releases.charter.build/cli/nightly/0.50.1/charter-0.50.1-darwin-arm64.tar.gz"
+      sha256 "04fb2693b4129eeae89770175d6306a5cb57fd25eaa69a3691cce70ff3b8fb95"
     end
     on_intel do
       # An Intel Homebrew on Apple silicon runs under Rosetta, which lacks the AVX the Intel build needs; the Apple
       # silicon binary runs natively there.
       if Hardware::CPU.in_rosetta2?
-        url "https://releases.charter.build/cli/nightly/0.49.1/charter-0.49.1-darwin-arm64.tar.gz"
-        sha256 "c8a69c7a022ec4a0fdef3e125f4fb725d57fd71a94f69410df588d2da7cb01b8"
+        url "https://releases.charter.build/cli/nightly/0.50.1/charter-0.50.1-darwin-arm64.tar.gz"
+        sha256 "04fb2693b4129eeae89770175d6306a5cb57fd25eaa69a3691cce70ff3b8fb95"
       else
-        url "https://releases.charter.build/cli/nightly/0.49.1/charter-0.49.1-darwin-x64.tar.gz"
-        sha256 "18acda1a22a140b24d272d10703f274abb03ea4915444f33b903297229ff9d84"
+        url "https://releases.charter.build/cli/nightly/0.50.1/charter-0.50.1-darwin-x64.tar.gz"
+        sha256 "d66ad76550c3dbb320a90a8d2302741527ec5a3b199ac287af29086afcf6b6ed"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://releases.charter.build/cli/nightly/0.49.1/charter-0.49.1-linux-arm64.tar.gz"
-      sha256 "d15075ea013dff4e20d7a87fec8d7e37364d345f1be83c30279b02d76b248b31"
+      url "https://releases.charter.build/cli/nightly/0.50.1/charter-0.50.1-linux-arm64.tar.gz"
+      sha256 "07e76b55c1ed4315795f16970fcfd8a3cf2aaf42715582e260bf1e43cd173328"
     end
     on_intel do
-      url "https://releases.charter.build/cli/nightly/0.49.1/charter-0.49.1-linux-x64.tar.gz"
-      sha256 "86d00a778458d1019c16ee607e73cb9fc0bba23fa2b40893c7e0a97adddf7dbd"
+      url "https://releases.charter.build/cli/nightly/0.50.1/charter-0.50.1-linux-x64.tar.gz"
+      sha256 "904645f68ec019f81ed0c35114ef1f2ef9330a4ab599c4f241d48220939b511b"
     end
   end
 
